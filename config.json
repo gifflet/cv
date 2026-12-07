@@ -1,0 +1,42 @@
+{
+  "themes": {
+    "dark": {
+      "background": "#0a2627",
+      "surface": "#103739",
+      "text": "#f4faf8",
+      "muted": "#a9c9c3",
+      "heading": "#f4faf8",
+      "accent": "#e8b45a",
+      "link": "#f0c478",
+      "border": "#246261",
+      "headerBackground": "#0f3d3e",
+      "headerText": "#f4faf8",
+      "headerLink": "#f0c478"
+    },
+    "light": {
+      "background": "#f4f7f6",
+      "surface": "#ffffff",
+      "text": "#17302f",
+      "muted": "#52706d",
+      "heading": "#0f3d3e",
+      "accent": "#a66a00",
+      "link": "#805100",
+      "border": "#d3e0dd",
+      "headerBackground": "#0f3d3e",
+      "headerText": "#f4faf8",
+      "headerLink": "#f0c478"
+    }
+  },
+  "layout": {
+    "maxWidth": "800px",
+    "sections": [
+      "summary",
+      "experience",
+      "projects",
+      "skills",
+      "education",
+      "languages"
+    ],
+    "expandedExperiences": 1
+  }
+}

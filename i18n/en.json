@@ -1,13 +1,13 @@
 {
     "personalInfo": {
         "name": "Guilherme Sousa",
-        "title": "Senior Software Developer",
+        "title": "Senior Software Developer | Backend and Full Stack",
         "contacts": [
             {
                 "type": "email",
                 "icon": "fas fa-envelope",
-                "value": "guisousa09@hotmail.com",
-                "href": "mailto:guisousa09@hotmail.com"
+                "value": "guilherme.sousa.dev@outlook.com",
+                "href": "mailto:guilherme.sousa.dev@outlook.com"
             },
             {
                 "type": "github",
@@ -17,6 +17,17 @@
             }
         ]
     },
+    "summary": [
+        "Senior software developer, in tech since 2017, focused on backend (Java and Spring Boot), distributed systems and infrastructure automation. Experienced in solution architecture and in cloud (Azure) and on-premises environments.",
+        {
+            "title": "Highlights:",
+            "items": [
+                "Distributed platforms for running tests across different devices and browsers.",
+                "Infrastructure provisioning APIs and test automation frameworks.",
+                "Merged contributions to KEDA, a CNCF project."
+            ]
+        }
+    ],
     "experience": [
         {
             "title": "Senior Developer",
@@ -24,41 +35,60 @@
             "type": "Full-time",
             "period": "2022 - Present",
             "responsibilities": [
-                "Working on strategic projects for automation, continuous integration, and scalable systems infrastructure.",
-                "Implementing complex solutions in DevOps environments, focusing on containerization, CI/CD pipeline automation, and development process optimization.",
-                "Technical reference within the company, applying best practices and advanced technologies in distributed and scalable environments, as well as mentoring the technical team."
+                "Working on strategic projects in automation, CI/CD and scalable infrastructure.",
+                "DevOps solutions: containerization, pipelines and process optimization.",
+                "Technical reference and mentor for the team."
             ]
         },
         {
             "title": "Mid-Level Developer",
-            "company": "RSI",
+            "company": "Keeggo",
             "type": "Full-time",
             "period": "2019 - 2022",
             "responsibilities": [
-                "Developing internal frameworks for system automation and integration, using advanced testing and monitoring tools.",
-                "Significant experience with containerization (Docker) and environment orchestration (Kubernetes), as well as implementing cloud solutions."
+                "Built internal automation and integration frameworks using Docker, Kubernetes and cloud solutions."
             ]
         },
         {
             "title": "Junior Developer",
-            "company": "RSI",
+            "company": "Keeggo",
             "type": "Full-time",
             "period": "2018 - 2019",
             "responsibilities": [
-                "Developing applications and frameworks focused on test automation and system integration.",
-                "Deepening knowledge in testing tools like Selenium and Appium, along with greater interaction with REST APIs and methodologies like TDD.",
-                "Contributing to projects requiring relational databases and the implementation of basic CI/CD pipelines."
+                "Built applications and frameworks for test automation and integration, using Selenium, Appium, REST APIs, TDD, relational databases and basic CI/CD."
             ]
         },
         {
             "title": "Trainee Developer",
-            "company": "RSI",
+            "company": "Keeggo",
             "type": "Full-time",
             "period": "2017 - 2018",
             "responsibilities": [
-                "Starting in software development, focusing on building basic automation tools to support software testing.",
-                "Initial experience in languages like Java and version control tools like Git, as well as an introduction to agile methodologies."
+                "Built automations and test support tools using Java, Git and agile practices."
             ]
+        },
+        {
+            "title": "QA Testing Intern",
+            "company": "Keeggo",
+            "type": "Internship",
+            "period": "2017",
+            "responsibilities": [
+                "Manual and automated testing of web applications with Selenium.",
+                "Built an internal tool that helped simplify XPath expressions.",
+                "The company was then called RSI Informática and is now Keeggo."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "name": "ccmd",
+            "url": "https://github.com/gifflet/ccmd",
+            "description": "Package manager for Claude Code commands and plugins, written in Go."
+        },
+        {
+            "name": "spring-cloud-microservices",
+            "url": "https://github.com/gifflet/spring-cloud-microservices",
+            "description": "Java microservices with Eureka, Gateway, OpenFeign, RabbitMQ, Keycloak and Docker."
         }
     ],
     "skills": [
@@ -71,7 +101,8 @@
                 "Python",
                 "Go",
                 "Ruby",
-                "Bash/Shell Scripting"
+                "Bash/Shell Scripting",
+                "TypeScript"
             ]
         },
         {
@@ -84,7 +115,16 @@
                 "Packer",
                 "Jenkins",
                 "Azure DevOps",
-                "Azure Portal"
+                "Azure Portal",
+                "Terraform"
+            ]
+        },
+        {
+            "category": "Cloud and Messaging",
+            "icon": "fa-cloud",
+            "items": [
+                "Azure",
+                "RabbitMQ"
             ]
         },
         {
@@ -105,7 +145,8 @@
                 "Selenium",
                 "Cypress",
                 "Postman",
-                "JMeter"
+                "JMeter",
+                "Appium"
             ]
         },
         {
@@ -121,7 +162,9 @@
             "items": [
                 "Spring",
                 "OpenCV (Image Processing)",
-                "Node.js"
+                "Node.js",
+                "Spring Boot",
+                "Next.js"
             ]
         },
         {
@@ -142,15 +185,36 @@
             ]
         }
     ],
-    "education": {
-        "institution": "FATEC",
-        "course": "Systems Analysis and Development",
-        "period": "2014 - 2018",
-        "status": "Incomplete"
-    },
+    "education": [
+        {
+            "institution": "Estácio",
+            "course": "Bachelor's degree in Software Engineering (distance learning)",
+            "period": "2025 - present",
+            "status": "In progress"
+        },
+        {
+            "institution": "FATEC",
+            "course": "Systems Analysis and Development",
+            "period": "2014 - 2018",
+            "status": "Incomplete"
+        }
+    ],
+    "languages": [
+        {
+            "name": "Portuguese",
+            "level": "Native or fluent"
+        },
+        {
+            "name": "English",
+            "level": "Limited working proficiency"
+        }
+    ],
     "sections": {
+        "summary": "About",
         "experience": "Experience",
+        "projects": "Projects",
         "skills": "Technical Skills",
-        "education": "Education"
+        "education": "Education",
+        "languages": "Languages"
     }
 }

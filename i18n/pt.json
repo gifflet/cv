@@ -1,13 +1,13 @@
 {
   "personalInfo": {
     "name": "Guilherme Sousa",
-    "title": "Desenvolvedor de Software Senior",
+    "title": "Desenvolvedor de Software Sênior | Backend e Full Stack",
     "contacts": [
       {
         "type": "email",
         "icon": "fas fa-envelope",
-        "value": "guisousa09@hotmail.com",
-        "href": "mailto:guisousa09@hotmail.com"
+        "value": "guilherme.sousa.dev@outlook.com",
+        "href": "mailto:guilherme.sousa.dev@outlook.com"
       },
       {
         "type": "github",
@@ -17,48 +17,78 @@
       }
     ]
   },
+  "summary": [
+    "Desenvolvedor de software sênior, na área desde 2017, com foco em backend (Java e Spring Boot), sistemas distribuídos e automação de infraestrutura. Experiência em arquitetura de soluções e em ambientes de nuvem (Azure) e on-premise.",
+    {
+      "title": "Destaques:",
+      "items": [
+        "Plataformas distribuídas para execução de testes em diferentes dispositivos e navegadores.",
+        "APIs de provisionamento de infraestrutura e frameworks de testes automatizados.",
+        "Contribuições aceitas no KEDA, projeto da CNCF."
+      ]
+    }
+  ],
   "experience": [
     {
-      "title": "Desenvolvedor Senior",
+      "title": "Desenvolvedor Sênior",
       "company": "Keeggo",
       "type": "Tempo integral",
       "period": "2022 - Presente",
       "responsibilities": [
-        "Atuação em projetos estratégicos de automação, integração contínua e infraestrutura de sistemas escaláveis.",
-        "Implementação de soluções complexas em ambientes DevOps, com foco em containerização, automação de pipelines CI/CD e otimização de processos de desenvolvimento.",
-        "Referência técnica na empresa, aplicando boas práticas e tecnologias avançadas em ambientes distribuídos e escaláveis, além de mentoria para a equipe técnica."
+        "Atuação em projetos estratégicos de automação, CI/CD e infraestrutura escalável.",
+        "Soluções em ambientes DevOps: containerização, pipelines e otimização de processos.",
+        "Referência técnica e mentoria da equipe."
       ]
     },
     {
       "title": "Desenvolvedor Pleno",
-      "company": "RSI",
+      "company": "Keeggo",
       "type": "Tempo integral",
       "period": "2019 - 2022",
       "responsibilities": [
-        "Desenvolvimento de frameworks internos para automação e integração de sistemas, utilizando ferramentas avançadas de teste e monitoramento.",
-        "Experiência significativa com containerização (Docker) e orquestração de ambientes (Kubernetes), além da implementação de soluções em nuvem."
+        "Desenvolvimento de frameworks internos de automação e integração, com Docker, Kubernetes e soluções em nuvem."
       ]
     },
     {
-      "title": "Desenvolvedor Junior",
-      "company": "RSI",
+      "title": "Desenvolvedor Júnior",
+      "company": "Keeggo",
       "type": "Tempo integral",
       "period": "2018 - 2019",
       "responsibilities": [
-        "Desenvolvimento de aplicações e frameworks voltados para automação de testes e integração de sistemas.",
-        "Aprofundamento em ferramentas de testes como Selenium e Appium, além de maior interação com APIs REST e metodologias como TDD.",
-        "Contribuição em projetos que exigiram o uso de bancos de dados relacionais e a implementação de pipelines básicos de CI/CD."
+        "Desenvolvimento de aplicações e frameworks de automação de testes e integração, com Selenium, Appium, APIs REST, TDD, bancos de dados relacionais e CI/CD básico."
       ]
     },
     {
       "title": "Desenvolvedor Trainee",
-      "company": "RSI",
+      "company": "Keeggo",
       "type": "Tempo integral",
       "period": "2017 - 2018",
       "responsibilities": [
-        "Início na área de desenvolvimento de software, com foco na construção de automações e ferramentas básicas para suporte a testes de software.",
-        "Experiência inicial em linguagens como Java e ferramentas de controle de versão como Git, além de introdução ao uso de metodologias ágeis."
+        "Desenvolvimento de automações e ferramentas de suporte a testes, com Java, Git e metodologias ágeis."
       ]
+    },
+    {
+      "title": "Estagiário de Testes (QA)",
+      "company": "Keeggo",
+      "type": "Estágio",
+      "period": "2017",
+      "responsibilities": [
+        "Testes manuais e automatizados de aplicações web usando Selenium.",
+        "Criação de uma ferramenta interna que ajudava a simplificar expressões XPath.",
+        "Empresa então chamada RSI Informática, hoje Keeggo."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "ccmd",
+      "url": "https://github.com/gifflet/ccmd",
+      "description": "Gerenciador de pacotes para comandos e plugins do Claude Code, escrito em Go."
+    },
+    {
+      "name": "spring-cloud-microservices",
+      "url": "https://github.com/gifflet/spring-cloud-microservices",
+      "description": "Microsserviços em Java com Eureka, Gateway, OpenFeign, RabbitMQ, Keycloak e Docker."
     }
   ],
   "skills": [
@@ -71,7 +101,8 @@
         "Python",
         "Go",
         "Ruby",
-        "Bash/Shell Scripting"
+        "Bash/Shell Scripting",
+        "TypeScript"
       ]
     },
     {
@@ -84,7 +115,16 @@
         "Packer",
         "Jenkins",
         "Azure DevOps",
-        "Azure Portal"
+        "Azure Portal",
+        "Terraform"
+      ]
+    },
+    {
+      "category": "Cloud e Mensageria",
+      "icon": "fa-cloud",
+      "items": [
+        "Azure",
+        "RabbitMQ"
       ]
     },
     {
@@ -105,7 +145,8 @@
         "Selenium",
         "Cypress",
         "Postman",
-        "JMeter"
+        "JMeter",
+        "Appium"
       ]
     },
     {
@@ -121,7 +162,9 @@
       "items": [
         "Spring",
         "OpenCV (Image Processing)",
-        "Node.js"
+        "Node.js",
+        "Spring Boot",
+        "Next.js"
       ]
     },
     {
@@ -142,15 +185,36 @@
       ]
     }
   ],
-  "education": {
-    "institution": "FATEC",
-    "course": "Análise e Desenvolvimento de Sistemas",
-    "period": "2014 - 2018",
-    "status": "Incompleto"
-  },
+  "education": [
+    {
+      "institution": "Estácio",
+      "course": "Bacharelado em Engenharia de Software (EAD)",
+      "period": "2025 - atual",
+      "status": "Em andamento"
+    },
+    {
+      "institution": "FATEC",
+      "course": "Análise e Desenvolvimento de Sistemas",
+      "period": "2014 - 2018",
+      "status": "Incompleto"
+    }
+  ],
+  "languages": [
+    {
+      "name": "Português",
+      "level": "Fluente ou nativo"
+    },
+    {
+      "name": "Inglês",
+      "level": "Básico a intermediário"
+    }
+  ],
   "sections": {
+    "summary": "Sobre",
     "experience": "Experiência",
+    "projects": "Projetos",
     "skills": "Habilidades Técnicas",
-    "education": "Educação"
+    "education": "Educação",
+    "languages": "Idiomas"
   }
 }

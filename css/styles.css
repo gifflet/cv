@@ -1,4 +1,32 @@
-/* Reset básico */
+/* Cores padrão. Podem ser sobrescritas em config.json */
+body.dark-theme {
+    --background: #0a2627;
+    --surface: #103739;
+    --text: #f4faf8;
+    --muted: #a9c9c3;
+    --heading: #f4faf8;
+    --accent: #e8b45a;
+    --link: #f0c478;
+    --border: #246261;
+    --header-background: #0f3d3e;
+    --header-text: #f4faf8;
+    --header-link: #f0c478;
+}
+
+body.light-theme {
+    --background: #f4f7f6;
+    --surface: #ffffff;
+    --text: #17302f;
+    --muted: #52706d;
+    --heading: #0f3d3e;
+    --accent: #a66a00;
+    --link: #805100;
+    --border: #d3e0dd;
+    --header-background: #0f3d3e;
+    --header-text: #f4faf8;
+    --header-link: #f0c478;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -6,204 +34,156 @@
 }
 
 body {
+    --max-width: 800px;
     font-family: Arial, sans-serif;
-    line-height: 1.6;
-    transition: background-color 0.5s, color 0.5s;
+    line-height: 1.5;
+    background-color: var(--background);
+    color: var(--text);
+    transition: background-color 0.3s, color 0.3s;
 }
 
-/* Tema escuro */
-body.dark-theme {
-    background-color: #2f2f2f;
-    /* Cor de fundo do tema escuro */
-    color: #ffffff;
-    /* Cor do texto no tema escuro */
-}
-
-.container.dark-theme,
-header.dark-theme,
-section.dark-theme {
-    background-color: #1e1e1e;
-    /* Cor de fundo das seções no tema escuro */
-}
-
-h1.dark-theme,
-h2.dark-theme,
-h3.dark-theme {
-    color: #ffffff;
-    /* Texto das cabeçalhos no tema escuro */
-}
-
-ul li.dark-theme {
-    background-color: #007acc;
-    /* Cor de fundo azul para os itens da lista no tema escuro */
-    color: #ffffff;
-    /* Cor do texto dos itens da lista no tema escuro */
-}
-
-a.dark-theme {
-    color: #00ccff;
-    /* Cor dos links no tema escuro (visível) */
-}
-
-/* Estilo geral do ícone de tema */
-#theme-toggle {
-    position: absolute;
-    /* Para posicionar o ícone no canto superior direito */
-    top: 20px;
-    /* Distância do topo */
-    right: 20px;
-    /* Distância da direita */
-    font-size: 24px;
-    /* Tamanho do ícone */
-    cursor: pointer;
-    /* Cursor de ponteiro ao passar sobre o ícone */
-    color: #ffffff;
-    /* Cor do ícone no tema escuro */
-}
-
-/* Ajuste do ícone no tema claro */
-body.light-theme #theme-toggle {
-    color: #000000;
-    /* Cor do ícone no tema claro */
-}
-
-/* Tema claro */
-body.light-theme {
-    background-color: #ffffff;
-    /* Cor de fundo do tema claro */
-    color: #000000;
-    /* Cor do texto no tema claro */
-}
-
-.container.light-theme,
-header.light-theme,
-section.light-theme {
-    background-color: #f0f0f0;
-    /* Cor de fundo das seções no tema claro */
-}
-
-h1.light-theme,
-h2.light-theme,
-h3.light-theme {
-    color: #000000;
-    /* Texto das cabeçalhos no tema claro */
-}
-
-ul li.light-theme {
-    background-color: #0056b3;
-    /* Cor de fundo azul para os itens da lista no tema claro */
-    color: #ffffff;
-    /* Cor do texto dos itens da lista no tema claro */
-}
-
-a.light-theme {
-    color: #007acc;
-    /* Cor dos links no tema claro (padrão) */
-}
-
-/* Estilo geral */
 .container {
-    max-width: 800px;
+    max-width: var(--max-width);
     margin: 20px auto;
-    padding: 20px;
-    border-radius: 8px;
+    padding: 0 16px 20px;
 }
 
 header {
     text-align: center;
-    margin-bottom: 20px;
-    position: relative;
-    /* Necessário para o posicionamento absoluto do ícone */
+    padding: 48px 16px 20px;
+    border-radius: 8px;
+    background-color: var(--header-background);
+    color: var(--header-text);
+    border-bottom: 4px solid var(--accent);
 }
 
 h1 {
-    font-size: 2.5em;
+    font-size: 2.2em;
 }
 
 h2 {
-    font-size: 1.5em;
+    font-size: 1.15em;
+    font-weight: normal;
     margin-bottom: 10px;
 }
 
 h3 {
-    font-size: 1.25em;
-    margin-top: 20px;
-    margin-bottom: 10px;
+    font-size: 1.2em;
+    margin: 20px 0 8px;
+    color: var(--heading);
 }
 
-ul {
-    list-style: none;
-    /* Remove as bolinhas padrão */
-    padding: 0;
+h3 i {
+    color: var(--accent);
 }
 
-ul li {
-    padding: 10px;
-    margin: 10px 0;
-    border-radius: 4px;
-}
-
-/* Estilos de link */
 a {
+    color: var(--link);
     text-decoration: none;
-    /* Remove o sublinhado */
+    overflow-wrap: anywhere;
 }
 
-/* Hover effect para links */
 a:hover {
     text-decoration: underline;
-    /* Sublinha no hover */
 }
 
-.experience {
-    margin-bottom: 10px;
-    padding: 15px;
+header a {
+    color: var(--header-link);
+}
+
+.contacts {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 20px;
+}
+
+.card {
+    margin-bottom: 8px;
+    padding: 12px 15px;
     border-radius: 8px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
 }
 
-.dark-theme .experience {
-    background-color: #1e1e1e;
+.card p + p {
+    margin-top: 6px;
 }
 
-.light-theme .experience {
-    background-color: #f0f0f0;
-}
-
+.meta,
 .period {
-    color: #888888;
-    /* Cor cinza neutra que funciona bem em ambos os temas */
-    font-style: italic;
-    margin: 5px 0;
+    color: var(--muted);
+    font-size: 0.92em;
+}
+
+.card ul {
+    padding-left: 20px;
+    margin-top: 6px;
+}
+
+summary {
+    cursor: pointer;
+}
+
+summary h4 {
+    display: inline;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.grid .card {
+    margin-bottom: 0;
+}
+
+.skills p {
+    margin: 0;
+    padding: 3px 0;
+}
+
+.skills i {
+    width: 22px;
+    color: var(--accent);
+}
+
+#theme-toggle {
+    position: absolute;
+    top: 34px;
+    right: max(28px, calc((100% - var(--max-width)) / 2 + 28px));
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--header-text);
 }
 
 .language-selector {
     position: absolute;
-    top: 20px;
-    left: 20px;
+    top: 32px;
+    left: max(28px, calc((100% - var(--max-width)) / 2 + 28px));
     display: flex;
     gap: 5px;
 }
 
 .language-selector button {
     padding: 5px 10px;
-    border: none;
+    border: 1px solid var(--header-text);
     border-radius: 4px;
     cursor: pointer;
-    background-color: #333;
-    color: #fff;
-    transition: all 0.3s ease;
+    background: transparent;
+    color: var(--header-text);
 }
 
 .language-selector button.active {
-    background-color: #007acc;
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #10201f;
+    font-weight: bold;
 }
 
-.light-theme .language-selector button {
-    background-color: #ddd;
-    color: #333;
-}
-
-.light-theme .language-selector button.active {
-    background-color: #007acc;
-    color: #fff;
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
