@@ -10,12 +10,6 @@
         "href": "mailto:guisousa09@hotmail.com"
       },
       {
-        "type": "phone",
-        "icon": "fas fa-phone",
-        "value": "",
-        "href": "tel:"
-      },
-      {
         "type": "github",
         "icon": "fab fa-github",
         "value": "gifflet",
